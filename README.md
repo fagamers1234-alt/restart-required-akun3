@@ -12,6 +12,10 @@ Entry for the [make.fun bounty "Restart Required to Update: The Honest One-Line 
 
 (151 characters, one line — 40 unsaved tabs, the 3 a.m. idea tab as the victim, and the two buttons everyone actually clicks.)
 
+## Why this line
+
+Every tab-hoarder knows the real cost of an update is not the restart itself — it is the one tab you never saved, the idea you had at 3 a.m. and trusted to memory. The popup is honest about that trade: `[Restart now]` dares you to lose it, `[Remind me never]` is the lie you tell yourself until the next update.
+
 ## How it works
 
 `main.ts` (Node 22, stdlib only) validates the entry against the gate (1–199 characters, exactly one line, not whitespace-only), writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output`), then reads the file back and verifies round-trip equality and the gate on the written content before exiting.
