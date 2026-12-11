@@ -25,6 +25,11 @@ function assertGate(text: string, label: string): void {
 
 assertGate(ENTRY, "pre-write");
 
+// The popup must offer both buttons: the dare and the lie.
+if (!ENTRY.includes("[Restart now]") || !ENTRY.includes("[Remind me never]")) {
+  throw new Error("pre-write: entry must offer both [Restart now] and [Remind me never]");
+}
+
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 const outPath = join(outDir, "entry.txt");
 mkdirSync(outDir, { recursive: true });
